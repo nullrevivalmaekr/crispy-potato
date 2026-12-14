@@ -1,0 +1,659 @@
+[
+ {
+  "key": "beanie",
+  "name": "Classic Beanie",
+  "description": "A cosy knit beanie.",
+  "type": "Hat",
+  "price": 12,
+  "file": "beanie.obj",
+  "image": "beanie.png",
+  "color": "#2f6fd0"
+ },
+ {
+  "key": "cap",
+  "name": "Red Baseball Cap",
+  "description": "The sporty classic.",
+  "type": "Hat",
+  "price": 20,
+  "file": "cap.obj",
+  "image": "cap.png",
+  "color": "#d23b3b"
+ },
+ {
+  "key": "party",
+  "name": "Party Hat",
+  "description": "Time to celebrate!",
+  "type": "Hat",
+  "price": 15,
+  "file": "party.obj",
+  "image": "party.png",
+  "color": "#e44bb1"
+ },
+ {
+  "key": "cowboy",
+  "name": "Cowboy Hat",
+  "description": "Yeehaw.",
+  "type": "Hat",
+  "price": 35,
+  "file": "cowboy.obj",
+  "image": "cowboy.png",
+  "color": "#8b5a2b",
+  "scale": 0.65
+ },
+ {
+  "key": "wizard",
+  "name": "Wizard Hat",
+  "description": "Casts a spell on style.",
+  "type": "Hat",
+  "price": 40,
+  "file": "wizard.obj",
+  "image": "wizard.png",
+  "color": "#6a3fb5",
+  "scale": 0.75
+ },
+ {
+  "key": "crown",
+  "name": "Golden Crown",
+  "description": "For royalty only.",
+  "type": "Hat",
+  "price": 60,
+  "file": "crown.obj",
+  "image": "crown.png",
+  "color": "#f2c230",
+  "scale": 0.8
+ },
+ {
+  "key": "viking",
+  "name": "Viking Helmet",
+  "description": "Horns included.",
+  "type": "Hat",
+  "price": 45,
+  "file": "viking.obj",
+  "image": "viking.png",
+  "color": "#9aa0a6",
+  "scale": 0.8
+ },
+ {
+  "key": "prop",
+  "name": "Propeller Cap",
+  "description": "Spin to win.",
+  "type": "Hat",
+  "price": 30,
+  "file": "prop.obj",
+  "image": "prop.png",
+  "color": "#3aa8e8"
+ },
+ {
+  "key": "halo",
+  "name": "Angel Halo",
+  "description": "Floating just above.",
+  "type": "Hat",
+  "price": 50,
+  "file": "halo.obj",
+  "image": "halo.png",
+  "color": "#ffe27a",
+  "offset": {
+   "x": 0,
+   "y": 0.25,
+   "z": 0
+  }
+ },
+ {
+  "key": "horns",
+  "name": "Devil Horns",
+  "description": "Mischief managed.",
+  "type": "Hat",
+  "price": 30,
+  "file": "horns.obj",
+  "image": "horns.png",
+  "color": "#c1272d",
+  "offset": {
+   "x": 0,
+   "y": -0.1,
+   "z": 0
+  }
+ },
+ {
+  "key": "cat",
+  "name": "Cat Ears",
+  "description": "Purrfect.",
+  "type": "Hat",
+  "price": 20,
+  "file": "cat.obj",
+  "image": "cat.png",
+  "color": "#222222",
+  "offset": {
+   "x": 0,
+   "y": -0.1,
+   "z": 0
+  }
+ },
+ {
+  "key": "bunny",
+  "name": "Bunny Ears",
+  "description": "Hop hop.",
+  "type": "Hat",
+  "price": 20,
+  "file": "bunny.obj",
+  "image": "bunny.png",
+  "color": "#f5f5f5",
+  "offset": {
+   "x": 0,
+   "y": -0.1,
+   "z": 0
+  }
+ },
+ {
+  "key": "cone",
+  "name": "Traffic Cone",
+  "description": "Caution: stylish.",
+  "type": "Hat",
+  "price": 10,
+  "file": "cone.obj",
+  "image": "cone.png",
+  "color": "#f26a1b"
+ },
+ {
+  "key": "chef",
+  "name": "Chef Hat",
+  "description": "Top chef.",
+  "type": "Hat",
+  "price": 18,
+  "file": "chef.obj",
+  "image": "chef.png",
+  "color": "#fafafa"
+ },
+ {
+  "key": "visor",
+  "name": "Sun Visor",
+  "description": "Shade on a budget.",
+  "type": "Hat",
+  "price": 12,
+  "file": "visor.obj",
+  "image": "visor.png",
+  "color": "#ffd23f"
+ },
+ {
+  "key": "tophat",
+  "name": "Black Top Hat",
+  "description": "A gentleman's classic.",
+  "type": "Hat",
+  "price": 25,
+  "file": "tophat.obj",
+  "image": "tophat.png",
+  "color": "#1b1b1b"
+ },
+ {
+  "key": "bowl",
+  "name": "Bowl Cut",
+  "description": "Simple and neat.",
+  "type": "Hair",
+  "price": 15,
+  "file": "bowl.obj",
+  "image": "bowl.png",
+  "color": "#6b4226",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "spiky",
+  "name": "Spiky Hair",
+  "description": "Gravity-defying.",
+  "type": "Hair",
+  "price": 20,
+  "file": "spiky.obj",
+  "image": "spiky.png",
+  "color": "#151515",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "long",
+  "name": "Long Hair",
+  "description": "Flows past the shoulders.",
+  "type": "Hair",
+  "price": 30,
+  "file": "long.obj",
+  "image": "long.png",
+  "color": "#e8c15a",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "mohawk",
+  "name": "Red Mohawk",
+  "description": "Loud and proud.",
+  "type": "Hair",
+  "price": 22,
+  "file": "mohawk.obj",
+  "image": "mohawk.png",
+  "color": "#d62828",
+  "offset": {
+   "x": 0,
+   "y": -0.4,
+   "z": 0
+  }
+ },
+ {
+  "key": "afro",
+  "name": "Big Afro",
+  "description": "Maximum volume.",
+  "type": "Hair",
+  "price": 28,
+  "file": "afro.obj",
+  "image": "afro.png",
+  "color": "#1c1c1c",
+  "offset": {
+   "x": 0,
+   "y": -0.2,
+   "z": 0
+  }
+ },
+ {
+  "key": "pigtails",
+  "name": "Pink Pigtails",
+  "description": "Cute and bouncy.",
+  "type": "Hair",
+  "price": 25,
+  "file": "pigtails.obj",
+  "image": "pigtails.png",
+  "color": "#ff7ac6",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "ponytail",
+  "name": "Ponytail",
+  "description": "Sporty and practical.",
+  "type": "Hair",
+  "price": 22,
+  "file": "ponytail.obj",
+  "image": "ponytail.png",
+  "color": "#7a4a2a",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "bun",
+  "name": "Top Bun",
+  "description": "Tied up high.",
+  "type": "Hair",
+  "price": 20,
+  "file": "bun.obj",
+  "image": "bun.png",
+  "color": "#f2f2f2",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "curly",
+  "name": "Curly Hair",
+  "description": "Bouncy curls.",
+  "type": "Hair",
+  "price": 24,
+  "file": "curly.obj",
+  "image": "curly.png",
+  "color": "#4b2e1a",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "bob",
+  "name": "Blue Bob",
+  "description": "A sharp bob cut.",
+  "type": "Hair",
+  "price": 24,
+  "file": "bob.obj",
+  "image": "bob.png",
+  "color": "#2b6fd6",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "emo",
+  "name": "Side Fringe",
+  "description": "Swept over the face.",
+  "type": "Hair",
+  "price": 18,
+  "file": "emo.obj",
+  "image": "emo.png",
+  "color": "#2a2a2a",
+  "offset": {
+   "x": 0,
+   "y": -0.5,
+   "z": 0
+  }
+ },
+ {
+  "key": "buzz",
+  "name": "Buzz Cut",
+  "description": "Short and clean.",
+  "type": "Hair",
+  "price": 8,
+  "file": "buzz.obj",
+  "image": "buzz.png",
+  "color": "#8a6a3b",
+  "offset": {
+   "x": 0,
+   "y": -0.45,
+   "z": 0
+  }
+ },
+ {
+  "key": "shades",
+  "name": "Cool Shades",
+  "description": "Look cool, feel cool.",
+  "type": "Face Accessory",
+  "price": 15,
+  "file": "shades.obj",
+  "image": "shades.png",
+  "color": "#111111",
+  "offset": {
+   "x": 0,
+   "y": 0.05,
+   "z": 0
+  }
+ },
+ {
+  "key": "nose",
+  "name": "Clown Nose",
+  "description": "Honk.",
+  "type": "Face Accessory",
+  "price": 8,
+  "file": "nose.obj",
+  "image": "nose.png",
+  "color": "#e6212b",
+  "offset": {
+   "x": 0,
+   "y": -0.1,
+   "z": 0
+  }
+ },
+ {
+  "key": "bowtie",
+  "name": "Red Bow Tie",
+  "description": "Fancy.",
+  "type": "Neck",
+  "price": 10,
+  "file": "bowtie.obj",
+  "image": "bowtie.png",
+  "color": "#cf2330"
+ },
+ {
+  "key": "backpack",
+  "name": "Green Backpack",
+  "description": "Carries your stuff.",
+  "type": "Back",
+  "price": 25,
+  "file": "backpack.obj",
+  "image": "backpack.png",
+  "color": "#3f8f4a",
+  "offset": {
+   "x": 0,
+   "y": 0.3,
+   "z": 0
+  }
+ },
+ {
+  "key": "wings",
+  "name": "Angel Wings",
+  "description": "Soar above the rest.",
+  "type": "Back",
+  "price": 70,
+  "file": "wings.obj",
+  "image": "wings.png",
+  "color": "#fafafa",
+  "offset": {
+   "x": 0,
+   "y": 0.5,
+   "z": 0.2
+  }
+ },
+ {
+  "key": "pads",
+  "name": "Shoulder Pad",
+  "description": "Armor up.",
+  "type": "Shoulder",
+  "price": 20,
+  "file": "pads.obj",
+  "image": "pads.png",
+  "color": "#7d8590",
+  "offset": {
+   "x": 0.2,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "key": "belt",
+  "name": "Utility Belt",
+  "description": "Always prepared.",
+  "type": "Waist",
+  "price": 18,
+  "file": "belt.obj",
+  "image": "belt.png",
+  "color": "#6b4a2b"
+ },
+ {
+  "key": "shirt_blue",
+  "name": "Classic Blue Shirt",
+  "description": "Simple, clean, classic.",
+  "type": "Shirt",
+  "price": 10,
+  "image": "shirt_blue.png",
+  "thumb": "shirt_blue_thumb.png"
+ },
+ {
+  "key": "shirt_red",
+  "name": "Red Long Sleeve",
+  "description": "A bold red shirt.",
+  "type": "Shirt",
+  "price": 10,
+  "image": "shirt_red.png",
+  "thumb": "shirt_red_thumb.png"
+ },
+ {
+  "key": "shirt_stripe",
+  "name": "Striped Shirt",
+  "description": "Black and white stripes.",
+  "type": "Shirt",
+  "price": 15,
+  "image": "shirt_stripe.png",
+  "thumb": "shirt_stripe_thumb.png"
+ },
+ {
+  "key": "shirt_jacket",
+  "name": "Black Jacket",
+  "description": "Zip it up.",
+  "type": "Shirt",
+  "price": 25,
+  "image": "shirt_jacket.png",
+  "thumb": "shirt_jacket_thumb.png"
+ },
+ {
+  "key": "shirt_plaid",
+  "name": "Plaid Flannel",
+  "description": "Cozy flannel.",
+  "type": "Shirt",
+  "price": 20,
+  "image": "shirt_plaid.png",
+  "thumb": "shirt_plaid_thumb.png"
+ },
+ {
+  "key": "shirt_green",
+  "name": "Forest Green Sweater",
+  "description": "Warm and green.",
+  "type": "Shirt",
+  "price": 15,
+  "image": "shirt_green.png",
+  "thumb": "shirt_green_thumb.png"
+ },
+ {
+  "key": "shirt_null",
+  "name": "Null Hoodie",
+  "description": "Official Null merch.",
+  "type": "Shirt",
+  "price": 35,
+  "image": "shirt_null.png",
+  "thumb": "shirt_null_thumb.png"
+ },
+ {
+  "key": "shirt_yellow",
+  "name": "Sunny Yellow Shirt",
+  "description": "Bright as the sun.",
+  "type": "Shirt",
+  "price": 10,
+  "image": "shirt_yellow.png",
+  "thumb": "shirt_yellow_thumb.png"
+ },
+ {
+  "key": "shirt_purple",
+  "name": "Purple Tracksuit Top",
+  "description": "Sporty.",
+  "type": "Shirt",
+  "price": 18,
+  "image": "shirt_purple.png",
+  "thumb": "shirt_purple_thumb.png"
+ },
+ {
+  "key": "pants_jeans",
+  "name": "Blue Jeans",
+  "description": "Never goes out of style.",
+  "type": "Pants",
+  "price": 12,
+  "image": "pants_jeans.png",
+  "thumb": "pants_jeans_thumb.png"
+ },
+ {
+  "key": "pants_black",
+  "name": "Black Pants",
+  "description": "Goes with everything.",
+  "type": "Pants",
+  "price": 12,
+  "image": "pants_black.png",
+  "thumb": "pants_black_thumb.png"
+ },
+ {
+  "key": "pants_khaki",
+  "name": "Khaki Pants",
+  "description": "Casual and neat.",
+  "type": "Pants",
+  "price": 12,
+  "image": "pants_khaki.png",
+  "thumb": "pants_khaki_thumb.png"
+ },
+ {
+  "key": "pants_red",
+  "name": "Red Track Pants",
+  "description": "Run fast.",
+  "type": "Pants",
+  "price": 14,
+  "image": "pants_red.png",
+  "thumb": "pants_red_thumb.png"
+ },
+ {
+  "key": "pants_camo",
+  "name": "Camo Pants",
+  "description": "Hard to spot.",
+  "type": "Pants",
+  "price": 20,
+  "image": "pants_camo.png",
+  "thumb": "pants_camo_thumb.png"
+ },
+ {
+  "key": "pants_white",
+  "name": "White Pants",
+  "description": "Crisp and clean.",
+  "type": "Pants",
+  "price": 12,
+  "image": "pants_white.png",
+  "thumb": "pants_white_thumb.png"
+ },
+ {
+  "key": "tee_smiley",
+  "name": "Smiley Tee",
+  "description": "Keep smiling.",
+  "type": "T-Shirt",
+  "price": 8,
+  "image": "tee_smiley.png",
+  "thumb": "tee_smiley_thumb.png"
+ },
+ {
+  "key": "tee_skull",
+  "name": "Skull Tee",
+  "description": "Spooky.",
+  "type": "T-Shirt",
+  "price": 10,
+  "image": "tee_skull.png",
+  "thumb": "tee_skull_thumb.png"
+ },
+ {
+  "key": "tee_heart",
+  "name": "Heart Tee",
+  "description": "Spread the love.",
+  "type": "T-Shirt",
+  "price": 8,
+  "image": "tee_heart.png",
+  "thumb": "tee_heart_thumb.png"
+ },
+ {
+  "key": "tee_null",
+  "name": "Null Logo Tee",
+  "description": "Rep the site.",
+  "type": "T-Shirt",
+  "price": 12,
+  "image": "tee_null.png",
+  "thumb": "tee_null_thumb.png"
+ },
+ {
+  "key": "tee_pizza",
+  "name": "Pizza Tee",
+  "description": "Slice of life.",
+  "type": "T-Shirt",
+  "price": 8,
+  "image": "tee_pizza.png",
+  "thumb": "tee_pizza_thumb.png"
+ },
+ {
+  "key": "tee_star",
+  "name": "Star Tee",
+  "description": "You are a star.",
+  "type": "T-Shirt",
+  "price": 10,
+  "image": "tee_star.png",
+  "thumb": "tee_star_thumb.png"
+ },
+ {
+  "key": "tee_rainbow",
+  "name": "Rainbow Tee",
+  "description": "Taste the rainbow.",
+  "type": "T-Shirt",
+  "price": 8,
+  "image": "tee_rainbow.png",
+  "thumb": "tee_rainbow_thumb.png"
+ }
+]
