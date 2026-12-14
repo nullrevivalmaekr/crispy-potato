@@ -1,0 +1,23 @@
+{
+  "port": 3000,
+  "host": "127.0.0.1",
+  "secureCookies": false,
+  "trustProxy": false,
+  "admins": [],
+  "adminDiscordIds": [],
+  "publicUrl": "https://toxim.win",
+  "permRanks": {},
+  "giveLimits": {
+    "executive": {
+      "perGive": 1000,
+      "perDay": 5000
+    }
+  },
+  "discord": {
+    "clientId": "",
+    "clientSecret": "",
+    "guildId": "",
+    "invite": "",
+    "required": false
+  }
+}

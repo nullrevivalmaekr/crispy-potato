@@ -1,0 +1,6 @@
+data
+config.json
+node_modules
+.git
+desktop
+pg-config.json
