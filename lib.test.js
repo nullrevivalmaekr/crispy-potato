@@ -1,0 +1,17 @@
+const L = require('../lib.js'); const assert = require('assert');
+const eq = (a, b) => assert.deepStrictEqual(a, b);
+eq(L.normalizeServer('localhost:3000'), 'http://localhost:3000');
+eq(L.normalizeServer(' 192.168.1.5:3000/foo '.trim()), 'http://192.168.1.5:3000');
+eq(L.normalizeServer('aquaration.example.com'), 'https://aquaration.example.com');
+eq(L.normalizeServer('https://aquaration.example.com/path?x=1'), 'https://aquaration.example.com');
+eq(L.normalizeServer('HTTP://Example.com:8080'), 'http://example.com:8080');
+eq(L.normalizeServer('javascript:alert(1)'), null); eq(L.normalizeServer('file:///c:/x'), null);
+eq(L.normalizeServer('ftp://x.com'), null); eq(L.normalizeServer(''), null); eq(L.normalizeServer('a b'), null);
+eq(L.normalizeServer('https://user:pw@evil.com'), null); eq(L.normalizeServer(null), null);
+eq(L.parseDeepLink('aquaration://play/12'), '12'); eq(L.parseDeepLink('aquaration://play/0/'), '0');
+eq(L.parseDeepLink('aquaration://play/../x'), null); eq(L.parseDeepLink('http://play/1'), null); eq(L.parseDeepLink('aquaration://play/1234567890'), null);
+eq(L.placeId('7'), '7'); eq(L.placeId('../../x'), '0'); eq(L.placeId(undefined), '0');
+eq(L.parseSessionCookie(['dlink=x; Path=/', 'tsid=abc123; HttpOnly; SameSite=Lax; Path=/; Max-Age=1209600'], 'tsid'), { name: 'tsid', value: 'abc123', maxAge: 1209600 });
+eq(L.parseSessionCookie(['other=1'], 'tsid'), null);
+const s = L.cleanSettings({ quality: 'ultra', sens: 99, fps: true, serverUrl: 'x y', fullscreen: true }); eq([s.quality, s.sens, s.fps, s.fullscreen, s.serverUrl], ['high', 1, true, true, 'https://toxim.win']);
+console.log('lib tests passed');

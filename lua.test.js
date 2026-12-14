@@ -1,0 +1,31 @@
+const assert = require('assert'), TL = require('../public/lua.js');
+function run(src, frames) {
+  const out = []; const L = TL.create({ print: t => out.push(t), warn: t => out.push('W:' + t) });
+  L.run(src, 't'); for (let i = 0; i < (frames || 5); i++) L.step(0.1, 50); return out;
+}
+const t = (name, src, want, frames) => { const got = run(src, frames); assert.deepStrictEqual(got, want, name + ' -> ' + JSON.stringify(got)); };
+t('basic', 'print(1+2, "a".."b", 10/4, 7%3, 2^10, #"hey")', ['3\tab\t2.5\t1\t1024\t3']);
+t('locals/closures', 'local function mk() local n=0 return function() n=n+1 return n end end local c=mk() c() print(c(), c())', ['2\t3']);
+t('tables', 'local t={1,2,3,x=5} t[#t+1]=4 print(#t, t.x, table.concat(t,","))', ['4\t5\t1,2,3,4']);
+t('for', 'local s=0 for i=1,10 do s=s+i end for i=3,1,-1 do s=s+i end print(s)', ['61']);
+t('pairs order', 'local t={10,20,a=1} local n=0 for k,v in pairs(t) do n=n+1 end for i,v in ipairs(t) do n=n+v end print(n)', ['33']);
+t('while/break/continue', 'local i=0 local s=0 while true do i=i+1 if i%2==0 then continue end if i>9 then break end s=s+i end print(s)', ['25']);
+t('repeat', 'local i=0 repeat local z=i i=i+1 until z>=3 print(i)', ['4']);
+t('varargs', 'local function f(...) return select("#",...), ... end print(f(1,nil,3))', ['3\t1\tnil\t3']);
+t('methods/meta', 'local A={} A.__index=A function A.new(x) return setmetatable({x=x},A) end function A:get() return self.x end print(A.new(7):get())', ['7']);
+t('metamethods', 'local V={} V.__add=function(a,b) return a.n+b.n end V.__tostring=function(s) return "V"..s.n end local a=setmetatable({n=1},V) local b=setmetatable({n=2},V) print(a+b, tostring(a))', ['3\tV1']);
+t('string fns', 'print(("Hello"):upper(), string.format("%5.2f|%d|%s|%03d", 3.14159, 42, "x", 7), ("a,b,c"):find(",",1,true), ("abc"):sub(2), ("abc"):sub(-2,-1))', ['HELLO\t 3.14|42|x|007\t2\tbc\tbc']);
+t('patterns', 'print(("key=val"):match("(%w+)=(%w+)")) print(("hello world"):gsub("o","0")) for w in ("a b c"):gmatch("%a") do io=w end print(io) print(("x1y22"):gsub("%d+", function(d) return "<"..d..">" end))', ['key\tval', 'hell0 w0rld\t2', 'c', 'x<1>y<22>\t2']);
+t('pcall/error', 'local ok,e=pcall(function() error("boom") end) print(ok,e) print(pcall(function() local x=nil return x.y end))', ['false\tboom', 'false\tt:1: attempt to index a nil value (field \'y\')']);
+t('error objects', 'local ok,e=pcall(error,{code=5}) print(type(e), e.code)', ['table\t5']);
+t('wait', 'print("a") wait(0.5) print("b")', ['a'], 3);
+t('wait done', 'print("a") wait(0.5) print("b")', ['a', 'b'], 8);
+t('coroutines', 'local co=coroutine.wrap(function() for i=1,3 do coroutine.yield(i) end end) print(co(),co(),co())', ['1\t2\t3']);
+t('co status', 'local co=coroutine.create(function(a) local b=coroutine.yield(a+1) return b*2 end) print(coroutine.resume(co,1)) print(coroutine.resume(co,10)) print(coroutine.status(co))', ['true\t2', 'true\t20', 'dead']);
+t('sort', 'local t={3,1,2} table.sort(t) print(table.concat(t,",")) table.sort(t,function(a,b) return a>b end) print(table.concat(t,","))', ['1,2,3', '3,2,1']);
+t('luau ops', 'local x=1 x+=2 x*=3 local s="a" s..="b" print(x,s,7//2)', ['9\tab\t3']);
+t('goto-less nested', 'local r={} for i=1,3 do for j=1,3 do if j==2 then break end r[#r+1]=i*j end end print(table.concat(r," "))', ['1 2 3']);
+t('infinite loop is sliced', 'local n=0 while true do n=n+1 end', [], 3);
+t('stack overflow', 'local function f() return 1+f() end print(pcall(f))', ['false\tt:1: stack overflow']);
+t('syntax error', 'print(', ["W:Script error: t:1: unexpected symbol near 'eof'"]);
+console.log('lua tests: ok');

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' http: https: data:; style-src 'self'; script-src 'self'">
+<title>Aquaration</title>
+<link rel="stylesheet" href="launcher.css">
+</head><body>
+<div id="app">
+
+  <!-- starting up -->
+  <section id="v-boot" class="center on"><img class="biglogo" src="logo.png" alt=""><div class="spin"></div><p id="boot-msg" class="muted">Starting...</p></section>
+
+  <!-- server address -->
+  <section id="v-server" class="center">
+    <div class="card narrow">
+      <img class="biglogo" src="logo.png" alt="">
+      <h1>Connect to an Aquaration server</h1>
+      <p class="muted">Type the address of the Aquaration website you play on.</p>
+      <input id="server-in" type="text" spellcheck="false" autocomplete="off" placeholder="toxim.win or localhost:3000">
+      <div id="server-err" class="err" hidden></div>
+      <div class="row"><button id="server-ok" class="btn primary grow">Connect</button><button id="server-cancel" class="btn" hidden>Cancel</button></div>
+    </div>
+  </section>
+
+  <!-- login -->
+  <section id="v-login" class="center">
+    <div class="card narrow">
+      <img class="biglogo" src="logo.png" alt="">
+      <h1>Log in to Aquaration</h1>
+      <label class="fl">Username or email<input id="user-in" type="text" autocomplete="username" spellcheck="false"></label>
+      <label class="fl">Password<input id="pass-in" type="password" autocomplete="current-password"></label>
+      <div id="login-err" class="err" hidden></div>
+      <div id="login-extra" class="row" hidden><button id="open-site" class="btn grow">Open the website</button></div>
+      <button id="login-ok" class="btn primary wide">Log in</button>
+      <div class="foot"><span>Playing on <b id="srv-label"></b></span> <a href="#" id="change-server">Change</a> &middot; <a href="#" id="signup-link">Create an account</a></div>
+    </div>
+  </section>
+
+  <!-- home: game list -->
+  <section id="v-home">
+    <header>
+      <div class="brand"><img src="logo.png" alt=""><span>AQUARATION</span></div>
+      <div class="grow"></div>
+      <div id="who" class="who"><b id="who-name"></b><span id="who-bal" class="bal"></span></div>
+      <button id="btn-settings" class="btn small">Settings</button>
+      <button id="btn-logout" class="btn small">Log out</button>
+    </header>
+    <main>
+      <div class="toolbar"><h2>Games</h2><div class="grow"></div><input id="search" type="search" placeholder="Search games" autocomplete="off"><button id="btn-refresh" class="btn small">Refresh</button></div>
+      <div id="notice" class="notice" hidden></div>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="muted" hidden>No games match your search.</p>
+    </main>
+    <footer><span>Aquaration <span id="ver"></span></span><span class="grow"></span><a href="#" id="web-home">Open website</a></footer>
+  </section>
+
+  <!-- settings -->
+  <div id="modal" class="modal" hidden>
+    <div class="card narrow">
+      <h1>Settings</h1>
+      <label class="fl">Graphics quality
+        <select id="set-q"><option value="low">Low (fastest)</option><option value="medium">Medium</option><option value="high">High (sharpest)</option></select></label>
+      <label class="fl">Camera speed <span id="sens-val" class="muted"></span><input id="set-s" type="range" min="0.4" max="2.5" step="0.1"></label>
+      <label class="ck"><input id="set-f" type="checkbox"> Start games in fullscreen</label>
+      <label class="ck"><input id="set-fps" type="checkbox"> Show FPS counter</label>
+      <p class="muted small">In a game: <b>F11</b> fullscreen, <b>Esc</b> menu, <b>F5</b> reload.</p>
+      <div class="row"><button id="set-server" class="btn grow">Change server</button><button id="set-close" class="btn primary grow">Done</button></div>
+    </div>
+  </div>
+</div>
+<script src="launcher.js"></script>
+</body></html>

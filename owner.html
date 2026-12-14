@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem("aq-theme")}catch(e){}if(t===null)t="classic08";if(t==="classic08"||t==="classic13")d.setAttribute("data-theme",t)})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Toxim Owner</title>
+<style>
+:root{--accent:#3892e8;--bg:#f1f2f7;--ink:#171a2b;--muted:#6a708a;--line:#e1e4ee;--top:#0f111a;--r:12px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
+header{background:var(--top);color:#fff;height:52px;display:flex;align-items:center;gap:12px;padding:0 20px;position:sticky;top:0;z-index:5}
+header b{font-size:20px}header .tag{background:rgba(16,185,218,0.18);border:1px solid rgba(28,69,115,0.5);color:#9aceff;border-radius:20px;padding:3px 12px;font-size:12px;letter-spacing:1.5px;font-weight:700}
+header .sp{flex:1}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:8px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+button.alt{background:#0d2747;color:var(--ink);border:1px solid var(--line)}button.dark{background:#112843}button.sm{padding:6px 12px;font-size:13px}button:disabled{opacity:.5}
+input,select{font:inherit;padding:9px 11px;border:1px solid #1c4573;border-radius:8px;background:#0d2747;width:100%}
+label{display:block;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.7px;margin:12px 0 5px}
+main{max-width:1180px;margin:0 auto;padding:26px 24px 80px}
+.card{background:#0d2747;border-radius:var(--r);box-shadow:0 2px 10px rgba(20,24,50,.07);padding:22px 24px;margin-bottom:18px}
+h2{margin:0 0 4px;font-size:26px}h3{margin:0 0 12px}.sub{color:var(--muted);margin:0 0 18px}
+.login{max-width:410px;margin:12vh auto 0}.login .card{padding:30px}
+.tabs{display:flex;gap:6px;margin:0 0 18px}.tabs a{padding:9px 18px;border-radius:9px;font-weight:700;color:var(--muted);cursor:pointer}.tabs a.on{background:var(--accent);color:#fff}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.7px;padding:8px 10px;border-bottom:2px solid var(--line)}
+td{padding:11px 10px;border-bottom:1px solid #1c4573;vertical-align:middle}tr:hover td{background:#142e45}
+.pill{display:inline-block;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;background:#173550;color:#dbeaf8}.pill.owner{background:#17344e;color:#53d8ea}.pill.executive,.pill.admin{background:#3b2f1c;color:#ffb53d}.pill.ban{background:#3b1c1c;color:#e25a5a}
+.bar{display:flex;gap:10px;margin-bottom:14px}.bar input{max-width:360px}.err{color:#53d8ea;font-weight:600;min-height:20px;margin-top:10px}.ok{color:#5fdd8e;font-weight:600}
+dialog{border:0;border-radius:14px;padding:0;width:min(560px,94vw);box-shadow:0 20px 70px rgba(0,0,0,.35)}dialog::backdrop{background:rgba(5,13,22,0.55)}
+dialog form{padding:24px 26px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.chk{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:14px}.chk input{width:auto}
+.hr{border-top:1px solid var(--line);margin:18px 0 6px}.note{font-size:13px;color:var(--muted);margin-top:6px}.warn{background:#3b331c;border:1px solid #f1d98a;border-radius:8px;padding:10px 12px;font-size:13px;margin-top:10px}
+.mono{font-family:ui-monospace,Consolas,monospace;color:var(--muted)}
+</style><style id="aquaration-theme">
+:root{--accent:#0ea5c9;--bg:#06182f;--ink:#e3f1ff;--muted:#8db0d3;--line:#1c4573;--top:#031529}
+</style>
+<style id="classic-theme">
+html[data-theme="classic08"]{color-scheme:light;--accent:#2f6bc2;--bg:#fff;--ink:#111;--muted:#555;--line:#999;--top:#2a62ad;--r:2px}
+html[data-theme="classic13"]{color-scheme:light;--accent:#1f78d1;--bg:#e3e3e3;--ink:#222;--muted:#6a6a6a;--line:#c8c8c8;--top:#232527;--r:3px}
+html[data-theme^="classic"] body{font-family:Verdana,Arial,sans-serif}
+html[data-theme^="classic"] input,html[data-theme^="classic"] select,html[data-theme^="classic"] textarea{color-scheme:light}
+html[data-theme^="classic"] header{border-bottom:1px solid #1a4a94}
+html[data-theme="classic08"] header{background:linear-gradient(#4a82d0,#2a62ad)}
+html[data-theme^="classic"] header .tag{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.5);color:#fff;border-radius:3px}
+html[data-theme^="classic"] button,html[data-theme^="classic"] .btn{background:linear-gradient(#6f9be0,#2f6bc2 55%,#1a4a94);border:1px solid #14407f;border-radius:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45);text-shadow:0 -1px 0 rgba(0,0,0,.35)}
+html[data-theme^="classic"] button.alt{background:linear-gradient(#fff,#e1e8f2);color:#0055aa;border:1px solid #7f93b3;text-shadow:none;box-shadow:inset 0 1px 0 #fff}
+html[data-theme^="classic"] button.dark{background:linear-gradient(#6f9be0,#1a4a94)}
+html[data-theme^="classic"] input,html[data-theme^="classic"] select{background:#fff;color:#111;border:1px solid #888;border-radius:2px}
+html[data-theme^="classic"] .card{background:#fff;border:1px solid #999;border-radius:2px;box-shadow:none}
+html[data-theme^="classic"] .tabs a{border-radius:2px}
+html[data-theme^="classic"] .tabs a.on{background:linear-gradient(#6f9be0,#2f6bc2 55%,#1a4a94);border:1px solid #14407f}
+html[data-theme^="classic"] td{border-bottom:1px solid #ccc}html[data-theme^="classic"] tr:hover td{background:#eef1f5}
+html[data-theme^="classic"] .pill{background:#dfe5ec;color:#111;border-radius:3px}html[data-theme^="classic"] .pill.owner{background:#dbe7f7;color:#0055aa}html[data-theme^="classic"] .pill.executive,html[data-theme^="classic"] .pill.admin{background:#fff1c9;color:#8a5a00}html[data-theme^="classic"] .pill.ban{background:#fbdcdc;color:#a52222}
+html[data-theme^="classic"] .err{color:#c0392b}html[data-theme^="classic"] .ok{color:#2e8b2e}
+html[data-theme^="classic"] .warn{background:#fff7c2;border-color:#d9c96a;color:#333;border-radius:2px}
+html[data-theme^="classic"] dialog{background:#fff;color:#111;border:2px solid #2a62ad;border-radius:3px}
+</style>
+<style id="green-black-theme">
+:root,html[data-theme]{color-scheme:dark;--accent:#22c55e;--bg:#050705;--ink:#e7f5e9;--muted:#9aab9d;--line:#354a38;--top:#080d09;--r:10px}
+html[data-theme],html[data-theme] body{background:#050705!important;color:#e7f5e9}
+html[data-theme] header,html[data-theme] .card,html[data-theme] dialog{background:#101510!important;color:#e7f5e9}
+html[data-theme] header{background:linear-gradient(100deg,#071009,#10401f 65%,#16803c)!important}
+html[data-theme] button,html[data-theme] .btn,html[data-theme] button.alt,html[data-theme] button.dark{background:#16803c!important;color:#fff!important;border-color:#22c55e!important}
+html[data-theme] input,html[data-theme] select,html[data-theme] textarea{background:#0c100d!important;color:#e7f5e9!important;border-color:#354a38!important;color-scheme:dark}
+</style></head><body>
+<header><img src="/img/toxim-logo.png" alt="Toxim" style="width:130px;height:auto;max-height:38px;object-fit:contain;margin-right:8px"><span class="tag">OWNER PANEL</span><span class="sp"></span><span id="who" class="mono"></span><button class="alt sm" id="out" hidden>Log out</button></header>
+<div id="app"></div>
+<script>
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function api(m,u,b){return fetch(u,{method:m,credentials:'same-origin',headers:b?{'Content-Type':'application/json'}:{},body:b?JSON.stringify(b):undefined}).then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok&&!j.error)j.error='Error '+r.status;if(j.code==='owner'&&ST&&ST.authed){location.reload()}return j})})}
+var ST=null,ROLES=[],tab='users';
+function boot(){api('GET','/api/owner/status').then(function(s){ST=s;ROLES=s.roles||[];s.authed?home():login()})}
+function login(){
+  $('out').hidden=true;$('who').textContent='';
+  $('app').innerHTML='<div class="login"><div class="card"><h2>Owner login</h2><p class="sub">This panel has its own password. Normal admin accounts cannot open it.</p>'+
+   (ST.configured?'<label>Password</label><input id="pw" type="password" autocomplete="current-password" autofocus><div class="err" id="e"></div><button id="go" style="width:100%;margin-top:6px">Unlock</button>'
+    :'<div class="warn"><b>No owner password is set yet.</b><br>On the computer that runs Toxim, double-click <b>set-owner-password.bat</b> (or run <code>node set-owner-password.js</code>), pick a password, then reload this page. It can only be set from the server itself, never from the website.</div>')+'</div></div>';
+  if(!ST.configured)return;
+  function go(){$('e').textContent='';api('POST','/api/owner/login',{password:$('pw').value}).then(function(r){if(r.error){$('e').textContent=r.error;return}boot()})}
+  $('go').onclick=go;$('pw').onkeydown=function(e){if(e.key==='Enter')go()};
+}
+$('out').onclick=function(){api('POST','/api/owner/logout',{}).then(boot)};
+function home(){
+  $('out').hidden=false;$('who').textContent='signed in as owner';
+  $('app').innerHTML='<main><h2>Owner panel</h2><p class="sub">Change IDs, usernames and roles for any account. Every action here is written to the activity log as [Owner panel].</p>'+
+   '<div class="tabs"><a data-t="users">Accounts</a><a data-t="pw">Owner password</a><a data-t="log">Owner log</a></div><div id="pane"></div></main>';
+  document.querySelectorAll('.tabs a').forEach(function(a){a.onclick=function(){tab=a.dataset.t;draw()}});draw();
+}
+function draw(){
+  document.querySelectorAll('.tabs a').forEach(function(a){a.classList.toggle('on',a.dataset.t===tab)});
+  ({users:users,pw:pwTab,log:logTab})[tab]();
+}
+/* ---- accounts ---- */
+function users(){
+  $('pane').innerHTML='<div class="card"><div class="bar"><input id="q" placeholder="Search by ID, username, email or Discord" autofocus><button id="sr">Search</button></div><div id="tb">Loading...</div></div>';
+  function load(){api('GET','/api/owner/users?q='+encodeURIComponent($('q').value)).then(function(r){
+    if(r.error){$('tb').innerHTML='<div class="err">'+esc(r.error)+'</div>';return}
+    $('tb').innerHTML='<table><tr><th>ID</th><th>Username</th><th>Role</th><th>Email</th><th>Items</th><th></th></tr>'+r.users.map(function(u){
+      return '<tr><td><b>#'+u.id+'</b></td><td><b>'+esc(u.username)+'</b>'+(u.verified?' <span class="pill">verified</span>':'')+(u.banned?' <span class="pill ban">banned</span>':'')+'</td><td><span class="pill '+esc(u.role)+'">'+esc(u.roleLabel)+'</span></td><td class="mono">'+esc(u.email)+'</td><td>'+u.items+'</td><td style="text-align:right"><button class="sm" data-id="'+u.id+'">Edit</button></td></tr>'}).join('')+'</table>'+
+      '<div class="note">Showing '+r.users.length+' of '+r.total+' accounts.</div>';
+    document.querySelectorAll('#tb button[data-id]').forEach(function(b){b.onclick=function(){edit(r.users.filter(function(u){return u.id===+b.dataset.id})[0])}});
+  })}
+  $('sr').onclick=load;$('q').onkeydown=function(e){if(e.key==='Enter')load()};load();
+}
+function edit(u){
+  var d=document.createElement('dialog');
+  d.innerHTML='<form method="dialog"><h3>Edit '+esc(u.username)+' <span class="mono">#'+u.id+'</span></h3><div class="g2">'+
+   '<div><label>Username</label><input id="f-name" value="'+esc(u.username)+'" maxlength="20"></div>'+
+   '<div><label>User ID</label><input id="f-id" type="number" min="1" value="'+u.id+'"></div></div>'+
+   '<div class="chk"><input type="checkbox" id="f-swap"><label style="margin:0;text-transform:none;letter-spacing:0;font-size:13px">If that ID is taken, swap IDs with that account</label></div>'+
+   '<div class="note">Changing the ID moves everything attached to it: inventory copies, created items, groups, forum posts, follows, promo claims and login sessions.</div>'+
+   '<div class="g2"><div><label>Role</label><select id="f-role">'+ROLES.map(function(r){return '<option value="'+r.role+'"'+(r.role===u.role?' selected':'')+'>'+esc(r.label)+'</option>'}).join('')+'</select></div>'+
+   '<div><label>Email</label><input id="f-mail" value="'+esc(u.email)+'"></div></div>'+
+   (u.configLocked?'<div class="warn">This account is listed as an Owner in config.json / ADMINS, so its role is locked to Owner until you remove it from there.</div>':'<div class="note">Admin / Executive / Owner roles unlock the matching permissions in the normal admin panel.</div>')+
+   '<div class="chk"><input type="checkbox" id="f-ver"'+(u.verified?' checked':'')+'><label style="margin:0;text-transform:none;letter-spacing:0;font-size:14px">Verified checkmark</label></div>'+
+   '<div class="err" id="f-e"></div><div style="display:flex;gap:10px;margin-top:14px"><button value="x" id="f-save" type="button">Save changes</button><button class="alt" value="cancel" formnovalidate>Close</button></div>'+
+   '<div class="hr"></div><label>Set a new password for this account</label><div style="display:flex;gap:10px"><input id="f-pw" type="text" placeholder="8+ characters" autocomplete="off"><button class="dark" type="button" id="f-setpw">Set</button></div>'+
+   '<div style="margin-top:12px"><button class="alt sm" type="button" id="f-lo">Force log out everywhere</button></div></form>';
+  document.body.appendChild(d);d.showModal();d.addEventListener('close',function(){d.remove()});
+  function msg(t,good){var e=d.querySelector('#f-e');e.className=good?'ok':'err';e.textContent=t}
+  d.querySelector('#f-save').onclick=function(){
+    var b={username:d.querySelector('#f-name').value,role:d.querySelector('#f-role').value,email:d.querySelector('#f-mail').value,verified:d.querySelector('#f-ver').checked,swap:d.querySelector('#f-swap').checked};
+    var nid=d.querySelector('#f-id').value;if(+nid!==u.id)b.newId=+nid;
+    api('POST','/api/owner/users/'+u.id+'/update',b).then(function(r){if(r.error)return msg(r.error);d.close();users()});
+  };
+  d.querySelector('#f-setpw').onclick=function(){api('POST','/api/owner/users/'+u.id+'/password',{password:d.querySelector('#f-pw').value}).then(function(r){r.error?msg(r.error):msg('Password changed and the account was logged out.',true)})};
+  d.querySelector('#f-lo').onclick=function(){api('POST','/api/owner/users/'+u.id+'/logout',{}).then(function(r){r.error?msg(r.error):msg('Logged out everywhere.',true)})};
+}
+/* ---- owner password ---- */
+function pwTab(){
+  $('pane').innerHTML='<div class="card" style="max-width:520px"><h3>Owner password</h3>'+(ST.envLocked?'<div class="warn">Your password comes from the <b>OWNER_PASSWORD</b> environment variable, so it can only be changed there.</div>':
+   '<label>Current password</label><input id="p0" type="password" autocomplete="current-password"><label>New password (10+ characters)</label><input id="p1" type="password" autocomplete="new-password"><div class="err" id="pe"></div><button id="psave">Change password</button><div class="note">Changing it logs this panel out. You can also reset it any time from the server with set-owner-password.bat.</div>')+'</div>';
+  if(ST.envLocked)return;
+  $('psave').onclick=function(){api('POST','/api/owner/password',{current:$('p0').value,password:$('p1').value}).then(function(r){if(r.error){$('pe').className='err';$('pe').textContent=r.error}else boot()})};
+}
+function logTab(){
+  $('pane').innerHTML='<div class="card"><h3>Owner actions</h3><div id="lg">Loading...</div></div>';
+  api('GET','/api/owner/log').then(function(r){$('lg').innerHTML=(r.log||[]).length?'<table><tr><th>When</th><th>Action</th><th>Detail</th></tr>'+r.log.map(function(l){return '<tr><td class="mono">'+new Date(l.t).toLocaleString()+'</td><td>'+esc(l.action)+'</td><td>'+esc(l.target)+'</td></tr>'}).join('')+'</table>':'Nothing yet.'});
+}
+boot();
+</script></body></html>
